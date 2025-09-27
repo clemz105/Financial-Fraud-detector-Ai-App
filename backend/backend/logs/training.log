@@ -1,0 +1,560 @@
+2025-07-18 01:19:51,969:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-18 01:19:52,108:INFO:[33mPress CTRL+C to quit[0m
+2025-07-18 01:19:52,720:INFO: * Restarting with stat
+2025-07-18 01:20:00,501:WARNING: * Debugger is active!
+2025-07-18 01:20:01,502:INFO: * Debugger PIN: 119-432-340
+2025-07-18 01:20:35,777:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-18 01:20:35,777:INFO:[33mPress CTRL+C to quit[0m
+2025-07-18 01:20:35,779:INFO: * Restarting with stat
+2025-07-18 01:20:38,698:WARNING: * Debugger is active!
+2025-07-18 01:20:38,704:INFO: * Debugger PIN: 119-432-340
+2025-07-18 01:21:13,849:INFO:127.0.0.1 - - [18/Jul/2025 01:21:13] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:21:14,228:INFO:127.0.0.1 - - [18/Jul/2025 01:21:14] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:02,656:INFO:127.0.0.1 - - [18/Jul/2025 01:25:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:02,905:INFO:127.0.0.1 - - [18/Jul/2025 01:25:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:32,532:INFO:127.0.0.1 - - [18/Jul/2025 01:25:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:32,782:INFO:127.0.0.1 - - [18/Jul/2025 01:25:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:34,799:INFO:127.0.0.1 - - [18/Jul/2025 01:25:34] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:35,055:INFO:127.0.0.1 - - [18/Jul/2025 01:25:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:35,116:INFO:127.0.0.1 - - [18/Jul/2025 01:25:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:35,354:INFO:127.0.0.1 - - [18/Jul/2025 01:25:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:35,374:INFO:127.0.0.1 - - [18/Jul/2025 01:25:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:36,153:INFO:127.0.0.1 - - [18/Jul/2025 01:25:36] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:25:36,474:INFO:127.0.0.1 - - [18/Jul/2025 01:25:36] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:29:11,705:INFO:127.0.0.1 - - [18/Jul/2025 01:29:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:29:11,958:INFO:127.0.0.1 - - [18/Jul/2025 01:29:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:37:23,296:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-18 01:37:23,296:INFO:[33mPress CTRL+C to quit[0m
+2025-07-18 01:37:23,320:INFO: * Restarting with stat
+2025-07-18 01:37:27,163:WARNING: * Debugger is active!
+2025-07-18 01:37:27,827:INFO: * Debugger PIN: 119-432-340
+2025-07-18 01:43:49,395:INFO:127.0.0.1 - - [18/Jul/2025 01:43:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:43:49,604:INFO:127.0.0.1 - - [18/Jul/2025 01:43:49] "[33mPOST /api/train HTTP/1.1[0m" 404 -
+2025-07-18 01:43:49,858:INFO:127.0.0.1 - - [18/Jul/2025 01:43:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 01:44:12,323:INFO:127.0.0.1 - - [18/Jul/2025 01:44:12] "[33mPOST /api/train HTTP/1.1[0m" 404 -
+2025-07-18 01:44:50,297:INFO:127.0.0.1 - - [18/Jul/2025 01:44:50] "[33mPOST /api/train HTTP/1.1[0m" 404 -
+2025-07-18 01:47:25,307:INFO:127.0.0.1 - - [18/Jul/2025 01:47:25] "[33mGET /train' HTTP/1.1[0m" 404 -
+2025-07-18 01:47:26,359:INFO:127.0.0.1 - - [18/Jul/2025 01:47:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-18 01:47:39,091:INFO:127.0.0.1 - - [18/Jul/2025 01:47:39] "[33mGET /train HTTP/1.1[0m" 404 -
+2025-07-18 01:47:45,499:INFO:127.0.0.1 - - [18/Jul/2025 01:47:45] "[33mGET / HTTP/1.1[0m" 404 -
+2025-07-18 01:49:02,105:INFO:127.0.0.1 - - [18/Jul/2025 01:49:02] "[33mPOST /api/train HTTP/1.1[0m" 404 -
+2025-07-18 02:00:03,885:INFO:127.0.0.1 - - [18/Jul/2025 02:00:03] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 02:00:04,160:INFO:127.0.0.1 - - [18/Jul/2025 02:00:04] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 02:27:35,308:INFO:127.0.0.1 - - [18/Jul/2025 02:27:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 02:27:35,484:INFO:127.0.0.1 - - [18/Jul/2025 02:27:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 02:39:13,045:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-18 02:39:13,046:INFO:[33mPress CTRL+C to quit[0m
+2025-07-18 02:39:13,059:INFO: * Restarting with stat
+2025-07-18 02:39:16,370:WARNING: * Debugger is active!
+2025-07-18 02:39:17,243:INFO: * Debugger PIN: 119-432-340
+2025-07-18 02:41:10,180:INFO:127.0.0.1 - - [18/Jul/2025 02:41:10] "[33mGET /api/train HTTP/1.1[0m" 404 -
+2025-07-18 03:13:45,148:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-18 03:13:45,530:INFO:[33mPress CTRL+C to quit[0m
+2025-07-18 03:13:45,700:INFO: * Restarting with stat
+2025-07-18 03:13:49,308:WARNING: * Debugger is active!
+2025-07-18 03:13:49,930:INFO: * Debugger PIN: 119-432-340
+2025-07-18 03:19:52,290:INFO:127.0.0.1 - - [18/Jul/2025 03:19:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 03:19:52,523:INFO:127.0.0.1 - - [18/Jul/2025 03:19:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 03:22:35,438:INFO:127.0.0.1 - - [18/Jul/2025 03:22:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 03:22:35,701:INFO:127.0.0.1 - - [18/Jul/2025 03:22:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 03:22:47,180:INFO:127.0.0.1 - - [18/Jul/2025 03:22:47] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 03:22:47,435:INFO:127.0.0.1 - - [18/Jul/2025 03:22:47] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:07:33,934:INFO:127.0.0.1 - - [18/Jul/2025 05:07:33] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:07:34,160:INFO:127.0.0.1 - - [18/Jul/2025 05:07:33] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:07:34,319:INFO:127.0.0.1 - - [18/Jul/2025 05:07:34] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:07:34,605:INFO:127.0.0.1 - - [18/Jul/2025 05:07:34] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:22:13,451:INFO:127.0.0.1 - - [18/Jul/2025 05:22:13] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:22:13,535:INFO:127.0.0.1 - - [18/Jul/2025 05:22:13] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:22:15,930:INFO:127.0.0.1 - - [18/Jul/2025 05:22:15] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:22:15,943:INFO:127.0.0.1 - - [18/Jul/2025 05:22:15] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:26:17,977:INFO:127.0.0.1 - - [18/Jul/2025 05:26:17] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:26:18,225:INFO:127.0.0.1 - - [18/Jul/2025 05:26:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:26:42,571:INFO:127.0.0.1 - - [18/Jul/2025 05:26:42] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:26:42,961:INFO:127.0.0.1 - - [18/Jul/2025 05:26:42] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:27:18,149:INFO:127.0.0.1 - - [18/Jul/2025 05:27:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 05:27:18,463:INFO:127.0.0.1 - - [18/Jul/2025 05:27:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 06:05:00,595:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-18 06:05:00,595:INFO:[33mPress CTRL+C to quit[0m
+2025-07-18 06:05:00,608:INFO: * Restarting with stat
+2025-07-18 06:05:05,391:WARNING: * Debugger is active!
+2025-07-18 06:05:05,995:INFO: * Debugger PIN: 119-432-340
+2025-07-18 06:10:07,313:INFO:127.0.0.1 - - [18/Jul/2025 06:10:07] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 06:10:07,505:INFO:127.0.0.1 - - [18/Jul/2025 06:10:07] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 07:01:11,288:INFO:127.0.0.1 - - [18/Jul/2025 07:01:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 07:01:11,329:INFO:127.0.0.1 - - [18/Jul/2025 07:01:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 07:14:52,553:INFO:127.0.0.1 - - [18/Jul/2025 07:14:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 07:14:52,780:INFO:127.0.0.1 - - [18/Jul/2025 07:14:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 07:17:06,589:INFO:127.0.0.1 - - [18/Jul/2025 07:17:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-18 07:17:06,773:INFO:127.0.0.1 - - [18/Jul/2025 07:17:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-20 10:03:47,964:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-20 10:03:47,994:INFO:[33mPress CTRL+C to quit[0m
+2025-07-20 10:03:48,007:INFO: * Restarting with stat
+2025-07-20 10:03:50,943:WARNING: * Debugger is active!
+2025-07-20 10:03:51,030:INFO: * Debugger PIN: 119-432-340
+2025-07-22 12:37:39,941:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-22 12:37:39,964:INFO:[33mPress CTRL+C to quit[0m
+2025-07-22 12:37:40,014:INFO: * Restarting with stat
+2025-07-22 12:37:44,109:WARNING: * Debugger is active!
+2025-07-22 12:37:44,182:INFO: * Debugger PIN: 520-278-377
+2025-07-22 12:55:59,027:INFO:127.0.0.1 - - [22/Jul/2025 12:55:58] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-22 12:56:00,333:INFO:127.0.0.1 - - [22/Jul/2025 12:56:00] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-25 12:00:40,822:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-25 12:00:40,839:INFO:[33mPress CTRL+C to quit[0m
+2025-07-25 12:00:40,870:INFO: * Restarting with stat
+2025-07-25 12:01:04,923:WARNING: * Debugger is active!
+2025-07-25 12:01:05,072:INFO: * Debugger PIN: 520-278-377
+2025-07-25 12:08:06,434:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-25 12:08:06,434:INFO:[33mPress CTRL+C to quit[0m
+2025-07-25 12:08:06,441:INFO: * Restarting with stat
+2025-07-25 12:08:14,010:WARNING: * Debugger is active!
+2025-07-25 12:08:14,020:INFO: * Debugger PIN: 520-278-377
+2025-07-25 12:15:58,439:INFO:127.0.0.1 - - [25/Jul/2025 12:15:58] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-25 12:15:58,495:INFO:127.0.0.1 - - [25/Jul/2025 12:15:58] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-25 12:31:29,599:INFO:127.0.0.1 - - [25/Jul/2025 12:31:29] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-25 12:31:29,867:INFO:127.0.0.1 - - [25/Jul/2025 12:31:29] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:26:45,869:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-31 10:26:45,898:INFO:[33mPress CTRL+C to quit[0m
+2025-07-31 10:26:45,913:INFO: * Restarting with stat
+2025-07-31 10:27:20,120:WARNING: * Debugger is active!
+2025-07-31 10:27:20,376:INFO: * Debugger PIN: 520-278-377
+2025-07-31 10:32:04,644:INFO:127.0.0.1 - - [31/Jul/2025 10:32:04] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:32:04,887:INFO:127.0.0.1 - - [31/Jul/2025 10:32:04] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:36:21,909:INFO:127.0.0.1 - - [31/Jul/2025 10:36:21] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:36:22,172:INFO:127.0.0.1 - - [31/Jul/2025 10:36:22] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:36:32,395:INFO:127.0.0.1 - - [31/Jul/2025 10:36:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:36:32,662:INFO:127.0.0.1 - - [31/Jul/2025 10:36:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:51:32,857:INFO:127.0.0.1 - - [31/Jul/2025 10:51:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:51:33,022:INFO:127.0.0.1 - - [31/Jul/2025 10:51:33] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:51:38,145:INFO:127.0.0.1 - - [31/Jul/2025 10:51:38] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:51:38,461:INFO:127.0.0.1 - - [31/Jul/2025 10:51:38] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:51:39,948:INFO:127.0.0.1 - - [31/Jul/2025 10:51:39] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:51:40,270:INFO:127.0.0.1 - - [31/Jul/2025 10:51:40] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:51:46,587:INFO:127.0.0.1 - - [31/Jul/2025 10:51:46] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:51:46,831:INFO:127.0.0.1 - - [31/Jul/2025 10:51:46] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:52:39,348:INFO:127.0.0.1 - - [31/Jul/2025 10:52:39] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:52:39,588:INFO:127.0.0.1 - - [31/Jul/2025 10:52:39] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:58:45,453:INFO:127.0.0.1 - - [31/Jul/2025 10:58:45] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 10:58:45,746:INFO:127.0.0.1 - - [31/Jul/2025 10:58:45] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:00:43,033:INFO:127.0.0.1 - - [31/Jul/2025 11:00:43] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:00:43,292:INFO:127.0.0.1 - - [31/Jul/2025 11:00:43] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:07:41,608:INFO:127.0.0.1 - - [31/Jul/2025 11:07:41] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:07:41,869:INFO:127.0.0.1 - - [31/Jul/2025 11:07:41] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:07:43,088:INFO:127.0.0.1 - - [31/Jul/2025 11:07:43] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:07:43,438:INFO:127.0.0.1 - - [31/Jul/2025 11:07:43] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:16:30,596:INFO:127.0.0.1 - - [31/Jul/2025 11:16:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:16:30,863:INFO:127.0.0.1 - - [31/Jul/2025 11:16:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:18:02,281:INFO:127.0.0.1 - - [31/Jul/2025 11:18:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:18:02,419:INFO:127.0.0.1 - - [31/Jul/2025 11:18:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:27:16,700:INFO:127.0.0.1 - - [31/Jul/2025 11:27:16] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:27:17,059:INFO:127.0.0.1 - - [31/Jul/2025 11:27:17] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:27:49,377:INFO:127.0.0.1 - - [31/Jul/2025 11:27:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:27:49,617:INFO:127.0.0.1 - - [31/Jul/2025 11:27:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:27:57,120:INFO:127.0.0.1 - - [31/Jul/2025 11:27:57] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:27:57,379:INFO:127.0.0.1 - - [31/Jul/2025 11:27:57] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:29:24,655:INFO:127.0.0.1 - - [31/Jul/2025 11:29:24] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:29:24,903:INFO:127.0.0.1 - - [31/Jul/2025 11:29:24] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:30:54,807:INFO:127.0.0.1 - - [31/Jul/2025 11:30:54] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:30:55,094:INFO:127.0.0.1 - - [31/Jul/2025 11:30:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:31:31,062:INFO:127.0.0.1 - - [31/Jul/2025 11:31:31] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:31:31,332:INFO:127.0.0.1 - - [31/Jul/2025 11:31:31] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:32:32,882:INFO:127.0.0.1 - - [31/Jul/2025 11:32:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:32:38,674:INFO:127.0.0.1 - - [31/Jul/2025 11:32:38] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:46:32,239:INFO:127.0.0.1 - - [31/Jul/2025 11:46:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:46:32,511:INFO:127.0.0.1 - - [31/Jul/2025 11:46:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:56:10,540:INFO:127.0.0.1 - - [31/Jul/2025 11:56:10] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:56:10,780:INFO:127.0.0.1 - - [31/Jul/2025 11:56:10] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:56:46,021:INFO:127.0.0.1 - - [31/Jul/2025 11:56:46] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:56:46,276:INFO:127.0.0.1 - - [31/Jul/2025 11:56:46] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:59:52,585:INFO:127.0.0.1 - - [31/Jul/2025 11:59:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 11:59:52,855:INFO:127.0.0.1 - - [31/Jul/2025 11:59:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:01:52,849:INFO:127.0.0.1 - - [31/Jul/2025 12:01:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:01:53,164:INFO:127.0.0.1 - - [31/Jul/2025 12:01:53] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:23:58,812:INFO:127.0.0.1 - - [31/Jul/2025 12:23:58] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:23:59,032:INFO:127.0.0.1 - - [31/Jul/2025 12:23:59] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:24:09,601:INFO:127.0.0.1 - - [31/Jul/2025 12:24:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:24:09,861:INFO:127.0.0.1 - - [31/Jul/2025 12:24:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:24:54,841:INFO:127.0.0.1 - - [31/Jul/2025 12:24:54] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:24:55,074:INFO:127.0.0.1 - - [31/Jul/2025 12:24:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:25:00,500:INFO:127.0.0.1 - - [31/Jul/2025 12:25:00] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:25:00,840:INFO:127.0.0.1 - - [31/Jul/2025 12:25:00] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:39:07,924:INFO:127.0.0.1 - - [31/Jul/2025 12:39:07] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:39:08,171:INFO:127.0.0.1 - - [31/Jul/2025 12:39:08] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:39:38,893:INFO:127.0.0.1 - - [31/Jul/2025 12:39:38] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:39:39,128:INFO:127.0.0.1 - - [31/Jul/2025 12:39:39] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:41:56,198:INFO:127.0.0.1 - - [31/Jul/2025 12:41:56] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 12:41:56,360:INFO:127.0.0.1 - - [31/Jul/2025 12:41:56] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 13:58:23,168:INFO:127.0.0.1 - - [31/Jul/2025 13:58:22] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 13:58:23,642:INFO:127.0.0.1 - - [31/Jul/2025 13:58:23] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:00:06,122:INFO:127.0.0.1 - - [31/Jul/2025 14:00:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:00:06,534:INFO:127.0.0.1 - - [31/Jul/2025 14:00:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:03:28,218:INFO:127.0.0.1 - - [31/Jul/2025 14:03:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:03:28,495:INFO:127.0.0.1 - - [31/Jul/2025 14:03:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:04:48,492:INFO:127.0.0.1 - - [31/Jul/2025 14:04:48] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:04:48,699:INFO:127.0.0.1 - - [31/Jul/2025 14:04:48] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:07:34,977:INFO:127.0.0.1 - - [31/Jul/2025 14:07:34] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:07:35,221:INFO:127.0.0.1 - - [31/Jul/2025 14:07:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:09:31,562:INFO:127.0.0.1 - - [31/Jul/2025 14:09:31] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:09:31,828:INFO:127.0.0.1 - - [31/Jul/2025 14:09:31] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:09:45,964:INFO:127.0.0.1 - - [31/Jul/2025 14:09:45] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:09:46,255:INFO:127.0.0.1 - - [31/Jul/2025 14:09:46] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:12:08,900:INFO:127.0.0.1 - - [31/Jul/2025 14:12:08] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:12:09,166:INFO:127.0.0.1 - - [31/Jul/2025 14:12:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:13:53,868:INFO:127.0.0.1 - - [31/Jul/2025 14:13:53] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:13:54,131:INFO:127.0.0.1 - - [31/Jul/2025 14:13:54] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:15:16,908:INFO:127.0.0.1 - - [31/Jul/2025 14:15:16] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:15:17,071:INFO:127.0.0.1 - - [31/Jul/2025 14:15:17] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:20:10,101:INFO:127.0.0.1 - - [31/Jul/2025 14:20:10] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:20:10,293:INFO:127.0.0.1 - - [31/Jul/2025 14:20:10] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:20:54,728:INFO:127.0.0.1 - - [31/Jul/2025 14:20:54] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:20:55,068:INFO:127.0.0.1 - - [31/Jul/2025 14:20:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:28:02,259:INFO:127.0.0.1 - - [31/Jul/2025 14:28:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:28:02,440:INFO:127.0.0.1 - - [31/Jul/2025 14:28:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:31:58,755:INFO:127.0.0.1 - - [31/Jul/2025 14:31:58] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:31:59,017:INFO:127.0.0.1 - - [31/Jul/2025 14:31:59] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:37:19,899:INFO:127.0.0.1 - - [31/Jul/2025 14:37:19] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:37:20,020:INFO:127.0.0.1 - - [31/Jul/2025 14:37:20] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:37:23,691:INFO:127.0.0.1 - - [31/Jul/2025 14:37:23] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:37:23,999:INFO:127.0.0.1 - - [31/Jul/2025 14:37:23] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:42:52,601:INFO:127.0.0.1 - - [31/Jul/2025 14:42:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:42:52,848:INFO:127.0.0.1 - - [31/Jul/2025 14:42:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:49:11,404:INFO:127.0.0.1 - - [31/Jul/2025 14:49:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-07-31 14:49:11,635:INFO:127.0.0.1 - - [31/Jul/2025 14:49:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-04 13:31:26,681:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-04 13:31:26,694:INFO:[33mPress CTRL+C to quit[0m
+2025-08-04 13:31:26,745:INFO: * Restarting with stat
+2025-08-04 13:31:29,661:WARNING: * Debugger is active!
+2025-08-04 13:31:29,697:INFO: * Debugger PIN: 520-278-377
+2025-08-04 13:37:42,285:INFO:127.0.0.1 - - [04/Aug/2025 13:37:42] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-04 13:37:42,635:INFO:127.0.0.1 - - [04/Aug/2025 13:37:42] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 07:57:25,684:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-06 07:57:25,730:INFO:[33mPress CTRL+C to quit[0m
+2025-08-06 07:57:25,748:INFO: * Restarting with stat
+2025-08-06 07:57:29,395:WARNING: * Debugger is active!
+2025-08-06 07:57:29,577:INFO: * Debugger PIN: 549-835-559
+2025-08-06 08:14:09,394:INFO:127.0.0.1 - - [06/Aug/2025 08:14:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:14:09,623:INFO:127.0.0.1 - - [06/Aug/2025 08:14:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:24:23,438:INFO:127.0.0.1 - - [06/Aug/2025 08:24:23] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:24:23,690:INFO:127.0.0.1 - - [06/Aug/2025 08:24:23] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:24:33,589:INFO:127.0.0.1 - - [06/Aug/2025 08:24:33] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:24:34,110:INFO:127.0.0.1 - - [06/Aug/2025 08:24:34] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:25:27,062:INFO:127.0.0.1 - - [06/Aug/2025 08:25:27] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:25:27,448:INFO:127.0.0.1 - - [06/Aug/2025 08:25:27] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:26:22,417:INFO:127.0.0.1 - - [06/Aug/2025 08:26:22] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:26:23,252:INFO:127.0.0.1 - - [06/Aug/2025 08:26:23] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:29:15,310:INFO:127.0.0.1 - - [06/Aug/2025 08:29:15] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 08:29:15,582:INFO:127.0.0.1 - - [06/Aug/2025 08:29:15] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 09:32:29,037:INFO:127.0.0.1 - - [06/Aug/2025 09:32:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 09:32:28,879:INFO:127.0.0.1 - - [06/Aug/2025 09:32:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 09:49:54,174:INFO:127.0.0.1 - - [06/Aug/2025 09:49:54] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 09:49:54,826:INFO:127.0.0.1 - - [06/Aug/2025 09:49:54] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 09:50:36,281:INFO:127.0.0.1 - - [06/Aug/2025 09:50:36] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 09:50:41,079:INFO:127.0.0.1 - - [06/Aug/2025 09:50:41] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 09:50:52,605:INFO:127.0.0.1 - - [06/Aug/2025 09:50:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 09:50:53,573:INFO:127.0.0.1 - - [06/Aug/2025 09:50:53] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 10:08:26,850:INFO:127.0.0.1 - - [06/Aug/2025 10:08:26] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-06 10:08:26,859:INFO:127.0.0.1 - - [06/Aug/2025 10:08:26] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-07 23:04:28,726:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-07 23:04:28,743:INFO:[33mPress CTRL+C to quit[0m
+2025-08-07 23:04:28,779:INFO: * Restarting with stat
+2025-08-07 23:04:33,456:WARNING: * Debugger is active!
+2025-08-07 23:04:33,715:INFO: * Debugger PIN: 549-835-559
+2025-08-07 23:08:10,816:INFO:127.0.0.1 - - [07/Aug/2025 23:08:10] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-07 23:08:10,954:INFO:127.0.0.1 - - [07/Aug/2025 23:08:10] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-07 23:10:52,676:INFO:127.0.0.1 - - [07/Aug/2025 23:10:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-07 23:10:52,943:INFO:127.0.0.1 - - [07/Aug/2025 23:10:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 05:38:51,050:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-08 05:38:51,068:INFO:[33mPress CTRL+C to quit[0m
+2025-08-08 05:38:51,080:INFO: * Restarting with stat
+2025-08-08 05:38:53,926:WARNING: * Debugger is active!
+2025-08-08 05:38:54,001:INFO: * Debugger PIN: 103-279-721
+2025-08-08 05:55:28,499:INFO:127.0.0.1 - - [08/Aug/2025 05:55:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 05:55:29,020:INFO:127.0.0.1 - - [08/Aug/2025 05:55:29] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 06:41:58,454:INFO:127.0.0.1 - - [08/Aug/2025 06:41:58] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 06:41:58,932:INFO:127.0.0.1 - - [08/Aug/2025 06:41:58] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 06:41:59,195:INFO:127.0.0.1 - - [08/Aug/2025 06:41:59] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 06:41:59,256:INFO:127.0.0.1 - - [08/Aug/2025 06:41:59] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 06:42:00,867:INFO:127.0.0.1 - - [08/Aug/2025 06:42:00] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 06:42:01,227:INFO:127.0.0.1 - - [08/Aug/2025 06:42:01] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 06:42:05,726:INFO:127.0.0.1 - - [08/Aug/2025 06:42:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 06:42:05,983:INFO:127.0.0.1 - - [08/Aug/2025 06:42:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 07:17:18,158:INFO: * Detected change in 'C:\\Users\\USER\\Desktop\\Financial Fraud detector Ai App\\backend\\routes\\training.py', reloading
+2025-08-08 07:17:46,588:INFO: * Restarting with stat
+2025-08-08 07:18:57,154:WARNING: * Debugger is active!
+2025-08-08 07:18:57,568:INFO: * Debugger PIN: 549-835-559
+2025-08-08 07:23:47,501:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-08 07:23:47,501:INFO:[33mPress CTRL+C to quit[0m
+2025-08-08 07:23:47,542:INFO: * Restarting with stat
+2025-08-08 07:23:50,770:WARNING: * Debugger is active!
+2025-08-08 07:23:50,774:INFO: * Debugger PIN: 549-835-559
+2025-08-08 08:27:54,636:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-08 08:27:54,649:INFO:[33mPress CTRL+C to quit[0m
+2025-08-08 08:27:54,697:INFO: * Restarting with stat
+2025-08-08 08:27:58,722:WARNING: * Debugger is active!
+2025-08-08 08:27:59,072:INFO: * Debugger PIN: 103-279-721
+2025-08-08 08:48:35,505:INFO:127.0.0.1 - - [08/Aug/2025 08:48:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 08:48:36,084:INFO:127.0.0.1 - - [08/Aug/2025 08:48:36] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 08:49:10,494:INFO:127.0.0.1 - - [08/Aug/2025 08:49:10] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 08:49:10,735:INFO:127.0.0.1 - - [08/Aug/2025 08:49:10] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 08:49:49,759:INFO:127.0.0.1 - - [08/Aug/2025 08:49:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 08:49:50,034:INFO:127.0.0.1 - - [08/Aug/2025 08:49:50] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:02:22,671:INFO:127.0.0.1 - - [08/Aug/2025 09:02:22] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:02:22,791:INFO:127.0.0.1 - - [08/Aug/2025 09:02:22] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:02:28,794:INFO:127.0.0.1 - - [08/Aug/2025 09:02:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:02:29,115:INFO:127.0.0.1 - - [08/Aug/2025 09:02:29] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:09:55,031:INFO:127.0.0.1 - - [08/Aug/2025 09:09:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:09:55,073:INFO:127.0.0.1 - - [08/Aug/2025 09:09:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:10:06,168:INFO:127.0.0.1 - - [08/Aug/2025 09:10:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:10:06,452:INFO:127.0.0.1 - - [08/Aug/2025 09:10:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:14:04,719:INFO:127.0.0.1 - - [08/Aug/2025 09:14:04] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:14:04,852:INFO:127.0.0.1 - - [08/Aug/2025 09:14:04] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:30:20,367:INFO:127.0.0.1 - - [08/Aug/2025 09:30:20] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:30:20,426:INFO:127.0.0.1 - - [08/Aug/2025 09:30:20] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:46:11,426:INFO:127.0.0.1 - - [08/Aug/2025 09:46:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:46:11,511:INFO:127.0.0.1 - - [08/Aug/2025 09:46:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:51:30,623:INFO:127.0.0.1 - - [08/Aug/2025 09:51:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:51:30,681:INFO:127.0.0.1 - - [08/Aug/2025 09:51:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:51:56,904:INFO:127.0.0.1 - - [08/Aug/2025 09:51:56] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:51:56,921:INFO:127.0.0.1 - - [08/Aug/2025 09:51:56] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:52:24,969:INFO:127.0.0.1 - - [08/Aug/2025 09:52:24] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:52:25,224:INFO:127.0.0.1 - - [08/Aug/2025 09:52:25] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:52:40,355:INFO:127.0.0.1 - - [08/Aug/2025 09:52:40] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:52:40,817:INFO:127.0.0.1 - - [08/Aug/2025 09:52:40] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:53:05,591:INFO:127.0.0.1 - - [08/Aug/2025 09:53:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:53:05,762:INFO:127.0.0.1 - - [08/Aug/2025 09:53:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:53:54,764:INFO:127.0.0.1 - - [08/Aug/2025 09:53:54] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:53:54,996:INFO:127.0.0.1 - - [08/Aug/2025 09:53:54] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:54:01,913:INFO:127.0.0.1 - - [08/Aug/2025 09:54:01] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 09:54:02,224:INFO:127.0.0.1 - - [08/Aug/2025 09:54:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 10:07:27,446:INFO:127.0.0.1 - - [08/Aug/2025 10:07:27] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 10:07:27,447:INFO:127.0.0.1 - - [08/Aug/2025 10:07:27] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 10:07:27,857:INFO:127.0.0.1 - - [08/Aug/2025 10:07:27] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 10:07:50,193:INFO:127.0.0.1 - - [08/Aug/2025 10:07:50] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-08 10:07:50,467:INFO:127.0.0.1 - - [08/Aug/2025 10:07:50] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 02:05:18,989:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-09 02:05:19,003:INFO:[33mPress CTRL+C to quit[0m
+2025-08-09 02:05:19,017:INFO: * Restarting with stat
+2025-08-09 02:05:28,673:WARNING: * Debugger is active!
+2025-08-09 02:05:29,314:INFO: * Debugger PIN: 549-835-559
+2025-08-09 02:07:02,399:INFO:127.0.0.1 - - [09/Aug/2025 02:07:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 02:07:02,466:INFO:127.0.0.1 - - [09/Aug/2025 02:07:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 02:24:12,205:INFO:127.0.0.1 - - [09/Aug/2025 02:24:12] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 02:24:12,211:INFO:127.0.0.1 - - [09/Aug/2025 02:24:12] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 08:56:11,193:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-09 08:56:11,209:INFO:[33mPress CTRL+C to quit[0m
+2025-08-09 08:56:11,224:INFO: * Restarting with stat
+2025-08-09 08:56:28,592:WARNING: * Debugger is active!
+2025-08-09 08:56:28,717:INFO: * Debugger PIN: 103-279-721
+2025-08-09 09:00:24,563:INFO:127.0.0.1 - - [09/Aug/2025 09:00:24] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 09:00:24,619:INFO:127.0.0.1 - - [09/Aug/2025 09:00:24] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 09:51:28,773:INFO:127.0.0.1 - - [09/Aug/2025 09:51:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 09:51:29,048:INFO:127.0.0.1 - - [09/Aug/2025 09:51:29] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 09:51:36,961:INFO:127.0.0.1 - - [09/Aug/2025 09:51:36] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 09:51:37,016:INFO:127.0.0.1 - - [09/Aug/2025 09:51:37] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 10:01:04,066:INFO: * Detected change in 'C:\\Users\\USER\\Desktop\\Financial Fraud detector Ai App\\backend\\model\\train_model.py', reloading
+2025-08-09 10:01:39,123:INFO: * Restarting with stat
+2025-08-09 10:02:38,621:WARNING: * Debugger is active!
+2025-08-09 10:02:38,856:INFO: * Debugger PIN: 549-835-559
+2025-08-09 10:05:22,318:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-09 10:05:22,339:INFO:[33mPress CTRL+C to quit[0m
+2025-08-09 10:05:22,345:INFO: * Restarting with stat
+2025-08-09 10:05:26,652:WARNING: * Debugger is active!
+2025-08-09 10:05:26,655:INFO: * Debugger PIN: 549-835-559
+2025-08-09 10:14:19,615:INFO: * Detected change in 'C:\\Users\\USER\\Desktop\\Financial Fraud detector Ai App\\backend\\app.py', reloading
+2025-08-09 10:14:21,187:INFO: * Restarting with stat
+2025-08-09 10:44:02,743:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-09 10:44:02,744:INFO:[33mPress CTRL+C to quit[0m
+2025-08-09 10:44:02,763:INFO: * Restarting with stat
+2025-08-09 10:44:07,701:WARNING: * Debugger is active!
+2025-08-09 10:44:08,147:INFO: * Debugger PIN: 549-835-559
+2025-08-09 11:08:11,735:INFO:127.0.0.1 - - [09/Aug/2025 11:08:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 11:10:16,957:INFO:127.0.0.1 - - [09/Aug/2025 11:10:16] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 11:10:17,501:INFO:127.0.0.1 - - [09/Aug/2025 11:10:17] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 11:10:18,311:INFO:127.0.0.1 - - [09/Aug/2025 11:10:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 11:10:18,608:INFO:127.0.0.1 - - [09/Aug/2025 11:10:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:20:15,881:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-09 12:20:15,911:INFO:[33mPress CTRL+C to quit[0m
+2025-08-09 12:20:15,937:INFO: * Restarting with stat
+2025-08-09 12:21:14,837:WARNING: * Debugger is active!
+2025-08-09 12:21:14,972:INFO: * Debugger PIN: 103-279-721
+2025-08-09 12:23:18,770:INFO:127.0.0.1 - - [09/Aug/2025 12:23:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:23:18,952:INFO:127.0.0.1 - - [09/Aug/2025 12:23:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:23:19,114:INFO:127.0.0.1 - - [09/Aug/2025 12:23:19] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:23:19,266:INFO:127.0.0.1 - - [09/Aug/2025 12:23:19] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:26:41,021:INFO:127.0.0.1 - - [09/Aug/2025 12:26:41] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:26:41,289:INFO:127.0.0.1 - - [09/Aug/2025 12:26:41] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:02,904:INFO:127.0.0.1 - - [09/Aug/2025 12:28:02] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:03,155:INFO:127.0.0.1 - - [09/Aug/2025 12:28:03] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:05,891:INFO:127.0.0.1 - - [09/Aug/2025 12:28:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:06,270:INFO:127.0.0.1 - - [09/Aug/2025 12:28:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:06,539:INFO:127.0.0.1 - - [09/Aug/2025 12:28:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:06,589:INFO:127.0.0.1 - - [09/Aug/2025 12:28:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:06,864:INFO:127.0.0.1 - - [09/Aug/2025 12:28:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:06,911:INFO:127.0.0.1 - - [09/Aug/2025 12:28:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:18,880:INFO:127.0.0.1 - - [09/Aug/2025 12:28:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:19,198:INFO:127.0.0.1 - - [09/Aug/2025 12:28:19] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:26,078:INFO:127.0.0.1 - - [09/Aug/2025 12:28:26] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:26,386:INFO:127.0.0.1 - - [09/Aug/2025 12:28:26] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:28,067:INFO:127.0.0.1 - - [09/Aug/2025 12:28:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:28,518:INFO:127.0.0.1 - - [09/Aug/2025 12:28:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:37,148:INFO:127.0.0.1 - - [09/Aug/2025 12:28:37] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:28:37,456:INFO:127.0.0.1 - - [09/Aug/2025 12:28:37] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:40:07,352:INFO:127.0.0.1 - - [09/Aug/2025 12:40:07] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:40:07,618:INFO:127.0.0.1 - - [09/Aug/2025 12:40:07] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:57:49,082:INFO:127.0.0.1 - - [09/Aug/2025 12:57:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-09 12:57:49,223:INFO:127.0.0.1 - - [09/Aug/2025 12:57:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 18:33:23,826:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-11 18:33:23,845:INFO:[33mPress CTRL+C to quit[0m
+2025-08-11 18:33:23,860:INFO: * Restarting with stat
+2025-08-11 18:34:03,580:WARNING: * Debugger is active!
+2025-08-11 18:34:03,783:INFO: * Debugger PIN: 103-279-721
+2025-08-11 18:45:33,065:INFO:127.0.0.1 - - [11/Aug/2025 18:45:33] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 18:45:33,253:INFO:127.0.0.1 - - [11/Aug/2025 18:45:33] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 18:46:18,091:INFO:127.0.0.1 - - [11/Aug/2025 18:46:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 18:46:18,346:INFO:127.0.0.1 - - [11/Aug/2025 18:46:18] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 18:53:55,169:INFO:127.0.0.1 - - [11/Aug/2025 18:53:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 18:53:55,367:INFO:127.0.0.1 - - [11/Aug/2025 18:53:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 19:20:05,722:INFO:127.0.0.1 - - [11/Aug/2025 19:20:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 19:20:05,806:INFO:127.0.0.1 - - [11/Aug/2025 19:20:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 19:20:57,504:INFO:127.0.0.1 - - [11/Aug/2025 19:20:57] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 19:20:57,592:INFO:127.0.0.1 - - [11/Aug/2025 19:20:57] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 19:21:36,450:INFO:127.0.0.1 - - [11/Aug/2025 19:21:36] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 19:21:36,689:INFO:127.0.0.1 - - [11/Aug/2025 19:21:36] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 19:22:41,910:INFO:127.0.0.1 - - [11/Aug/2025 19:22:41] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 19:22:42,181:INFO:127.0.0.1 - - [11/Aug/2025 19:22:42] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:03:42,842:INFO:127.0.0.1 - - [11/Aug/2025 20:03:42] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:03:42,867:INFO:127.0.0.1 - - [11/Aug/2025 20:03:42] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:06:09,631:INFO:127.0.0.1 - - [11/Aug/2025 20:06:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:06:09,927:INFO:127.0.0.1 - - [11/Aug/2025 20:06:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:06:40,161:INFO:127.0.0.1 - - [11/Aug/2025 20:06:40] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:06:40,429:INFO:127.0.0.1 - - [11/Aug/2025 20:06:40] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:29:56,651:INFO:127.0.0.1 - - [11/Aug/2025 20:29:56] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:29:56,663:INFO:127.0.0.1 - - [11/Aug/2025 20:29:56] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:32:30,478:INFO:127.0.0.1 - - [11/Aug/2025 20:32:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:32:30,816:INFO:127.0.0.1 - - [11/Aug/2025 20:32:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:32:32,501:INFO:127.0.0.1 - - [11/Aug/2025 20:32:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:32:32,731:INFO:127.0.0.1 - - [11/Aug/2025 20:32:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:32:33,894:INFO:127.0.0.1 - - [11/Aug/2025 20:32:33] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:32:34,213:INFO:127.0.0.1 - - [11/Aug/2025 20:32:34] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:32:36,735:INFO:127.0.0.1 - - [11/Aug/2025 20:32:36] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:32:37,062:INFO:127.0.0.1 - - [11/Aug/2025 20:32:37] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:43:07,322:INFO:127.0.0.1 - - [11/Aug/2025 20:43:07] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:44:35,088:INFO:127.0.0.1 - - [11/Aug/2025 20:44:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:44:37,804:INFO:127.0.0.1 - - [11/Aug/2025 20:44:35] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:45:30,656:INFO:127.0.0.1 - - [11/Aug/2025 20:45:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:45:30,914:INFO:127.0.0.1 - - [11/Aug/2025 20:45:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:45:32,177:INFO:127.0.0.1 - - [11/Aug/2025 20:45:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:45:32,568:INFO:127.0.0.1 - - [11/Aug/2025 20:45:32] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:45:36,835:INFO:127.0.0.1 - - [11/Aug/2025 20:45:36] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:45:37,148:INFO:127.0.0.1 - - [11/Aug/2025 20:45:37] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:54:45,563:INFO:127.0.0.1 - - [11/Aug/2025 20:54:45] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:54:52,366:INFO:127.0.0.1 - - [11/Aug/2025 20:54:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 20:54:52,706:INFO:127.0.0.1 - - [11/Aug/2025 20:54:52] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 21:01:08,619:INFO:127.0.0.1 - - [11/Aug/2025 21:01:08] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 21:01:08,877:INFO:127.0.0.1 - - [11/Aug/2025 21:01:08] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 21:03:24,550:INFO:127.0.0.1 - - [11/Aug/2025 21:03:24] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-11 21:03:24,946:INFO:127.0.0.1 - - [11/Aug/2025 21:03:24] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 07:38:05,404:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-12 07:38:05,416:INFO:[33mPress CTRL+C to quit[0m
+2025-08-12 07:38:05,436:INFO: * Restarting with stat
+2025-08-12 07:38:08,939:WARNING: * Debugger is active!
+2025-08-12 07:38:09,044:INFO: * Debugger PIN: 549-835-559
+2025-08-12 08:10:20,674:INFO:127.0.0.1 - - [12/Aug/2025 08:10:20] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:10:21,563:INFO:127.0.0.1 - - [12/Aug/2025 08:10:21] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:15:55,384:INFO:127.0.0.1 - - [12/Aug/2025 08:15:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:15:55,634:INFO:127.0.0.1 - - [12/Aug/2025 08:15:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:19:34,291:INFO:127.0.0.1 - - [12/Aug/2025 08:19:34] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:19:34,655:INFO:127.0.0.1 - - [12/Aug/2025 08:19:34] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:33:05,649:INFO:127.0.0.1 - - [12/Aug/2025 08:33:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:33:05,946:INFO:127.0.0.1 - - [12/Aug/2025 08:33:05] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:49:27,904:INFO:127.0.0.1 - - [12/Aug/2025 08:49:27] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:49:27,968:INFO:127.0.0.1 - - [12/Aug/2025 08:49:27] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:51:00,917:INFO:127.0.0.1 - - [12/Aug/2025 08:51:00] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:51:00,935:INFO:127.0.0.1 - - [12/Aug/2025 08:51:00] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:51:13,002:INFO:127.0.0.1 - - [12/Aug/2025 08:51:13] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:51:13,253:INFO:127.0.0.1 - - [12/Aug/2025 08:51:13] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:51:15,157:INFO:127.0.0.1 - - [12/Aug/2025 08:51:15] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:51:15,572:INFO:127.0.0.1 - - [12/Aug/2025 08:51:15] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:51:16,473:INFO:127.0.0.1 - - [12/Aug/2025 08:51:16] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:51:16,799:INFO:127.0.0.1 - - [12/Aug/2025 08:51:16] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:53:01,755:INFO:127.0.0.1 - - [12/Aug/2025 08:53:01] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:53:01,852:INFO:127.0.0.1 - - [12/Aug/2025 08:53:01] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:58:33,253:INFO:127.0.0.1 - - [12/Aug/2025 08:58:33] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:58:33,486:INFO:127.0.0.1 - - [12/Aug/2025 08:58:33] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:58:37,839:INFO:127.0.0.1 - - [12/Aug/2025 08:58:37] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:58:38,185:INFO:127.0.0.1 - - [12/Aug/2025 08:58:38] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:58:41,041:INFO:127.0.0.1 - - [12/Aug/2025 08:58:41] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:58:41,357:INFO:127.0.0.1 - - [12/Aug/2025 08:58:41] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:59:09,189:INFO:127.0.0.1 - - [12/Aug/2025 08:59:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 08:59:09,461:INFO:127.0.0.1 - - [12/Aug/2025 08:59:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:04:48,244:INFO:127.0.0.1 - - [12/Aug/2025 09:04:48] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:04:48,518:INFO:127.0.0.1 - - [12/Aug/2025 09:04:48] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:04:50,181:INFO:127.0.0.1 - - [12/Aug/2025 09:04:50] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:04:50,391:INFO:127.0.0.1 - - [12/Aug/2025 09:04:50] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:04:50,797:INFO:127.0.0.1 - - [12/Aug/2025 09:04:50] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:04:51,178:INFO:127.0.0.1 - - [12/Aug/2025 09:04:51] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:04:55,014:INFO:127.0.0.1 - - [12/Aug/2025 09:04:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:04:55,367:INFO:127.0.0.1 - - [12/Aug/2025 09:04:55] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:17:11,746:INFO:127.0.0.1 - - [12/Aug/2025 09:17:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:17:11,898:INFO:127.0.0.1 - - [12/Aug/2025 09:17:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:17:40,789:INFO:127.0.0.1 - - [12/Aug/2025 09:17:40] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:17:40,916:INFO:127.0.0.1 - - [12/Aug/2025 09:17:40] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:17:48,154:INFO:127.0.0.1 - - [12/Aug/2025 09:17:48] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:17:48,442:INFO:127.0.0.1 - - [12/Aug/2025 09:17:48] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:25:06,108:INFO:127.0.0.1 - - [12/Aug/2025 09:25:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:25:06,309:INFO:127.0.0.1 - - [12/Aug/2025 09:25:06] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:30:11,750:INFO:127.0.0.1 - - [12/Aug/2025 09:30:11] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:30:12,010:INFO:127.0.0.1 - - [12/Aug/2025 09:30:12] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:34:01,650:INFO:127.0.0.1 - - [12/Aug/2025 09:34:01] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:34:01,797:INFO:127.0.0.1 - - [12/Aug/2025 09:34:01] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:34:49,307:INFO:127.0.0.1 - - [12/Aug/2025 09:34:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:34:49,606:INFO:127.0.0.1 - - [12/Aug/2025 09:34:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:09,671:INFO:127.0.0.1 - - [12/Aug/2025 09:35:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:09,916:INFO:127.0.0.1 - - [12/Aug/2025 09:35:09] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:15,599:INFO:127.0.0.1 - - [12/Aug/2025 09:35:15] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:15,920:INFO:127.0.0.1 - - [12/Aug/2025 09:35:15] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:22,613:INFO:127.0.0.1 - - [12/Aug/2025 09:35:22] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:22,888:INFO:127.0.0.1 - - [12/Aug/2025 09:35:22] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:37,574:INFO:127.0.0.1 - - [12/Aug/2025 09:35:37] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:37,848:INFO:127.0.0.1 - - [12/Aug/2025 09:35:37] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:47,135:INFO:127.0.0.1 - - [12/Aug/2025 09:35:47] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 09:35:47,391:INFO:127.0.0.1 - - [12/Aug/2025 09:35:47] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 10:18:28,435:INFO:127.0.0.1 - - [12/Aug/2025 10:18:28] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 10:18:28,460:INFO:127.0.0.1 - - [12/Aug/2025 10:18:27] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 10:22:47,354:INFO:127.0.0.1 - - [12/Aug/2025 10:22:47] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 10:22:47,583:INFO:127.0.0.1 - - [12/Aug/2025 10:22:47] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 10:37:30,352:INFO:127.0.0.1 - - [12/Aug/2025 10:37:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-08-12 10:37:30,796:INFO:127.0.0.1 - - [12/Aug/2025 10:37:30] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-09-25 04:56:18,353:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-25 04:56:18,365:INFO:[33mPress CTRL+C to quit[0m
+2025-09-25 04:56:18,433:INFO: * Restarting with stat
+2025-09-25 04:56:22,154:WARNING: * Debugger is active!
+2025-09-25 04:56:22,372:INFO: * Debugger PIN: 549-835-559
+2025-09-25 05:07:49,027:INFO:127.0.0.1 - - [25/Sep/2025 05:07:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-09-25 05:07:49,158:INFO:127.0.0.1 - - [25/Sep/2025 05:07:49] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-09-25 05:17:14,629:INFO:127.0.0.1 - - [25/Sep/2025 05:17:14] "[33mGET /transactions HTTP/1.1[0m" 404 -
+2025-09-25 05:17:15,247:INFO:127.0.0.1 - - [25/Sep/2025 05:17:15] "[33mGET /transactions HTTP/1.1[0m" 404 -
